@@ -1,0 +1,764 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LearnHub | Online Learning Platform</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f6ff;
+    color:#172044;
+}
+html{scroll-behavior:smooth}
+a{text-decoration:none;color:inherit}
+header{
+    background:#101b4b;
+    color:white;
+    padding:18px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+.logo{font-size:27px;font-weight:bold}
+.logo span{color:#a78bfa}
+nav a{margin:0 12px;font-weight:bold}
+nav a:hover{color:#a78bfa}
+section{padding:65px 8%;scroll-margin-top:75px}
+h1,h2,h3{margin-bottom:18px}
+p{line-height:1.7}
+.btn{
+    display:inline-block;
+    background:#6338df;
+    color:white;
+    padding:13px 25px;
+    border-radius:8px;
+    margin-top:18px;
+    font-weight:bold;
+    border:none;
+    cursor:pointer;
+}
+.btn:hover{background:#4520b5}
+.hero{
+    min-height:550px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:35px;
+    background:linear-gradient(120deg,#101b4b,#3930a8,#7138e8);
+    color:white;
+}
+.hero-content{max-width:550px}
+.hero h1{font-size:55px}
+.hero h1 span{color:#c4b5fd}
+.hero p{font-size:18px}
+.hero img{
+    width:43%;
+    max-width:450px;
+    border-radius:25px;
+}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:35px;color:#39218f}
+.heading p{color:#667085}
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+.login-box{
+    max-width:450px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 5px 25px #0001;
+}
+input{
+    width:100%;
+    padding:13px;
+    margin:8px 0 17px;
+    border:1px solid #ccd2e5;
+    border-radius:8px;
+}
+label{font-weight:bold}
+.notice{
+    background:#fff2cc;
+    padding:12px;
+    border-radius:8px;
+    font-size:13px;
+    margin:10px 0;
+}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:22px;
+}
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px #0001;
+    transition:.3s;
+}
+.card:hover{
+    transform:translateY(-7px);
+    box-shadow:0 10px 25px #6338df30;
+}
+.icon{font-size:45px;margin-bottom:15px}
+.card h3{color:#4520b5}
+.course{
+    background:white;
+    border-radius:18px;
+    padding:35px;
+    margin-bottom:35px;
+    box-shadow:0 5px 20px #0001;
+}
+.course h2{color:#4520b5;font-size:32px}
+.course ul{padding-left:25px;line-height:2}
+.video{
+    margin-top:25px;
+    width:100%;
+    aspect-ratio:16/9;
+    border:0;
+    border-radius:12px;
+}
+.quiz-box{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    margin:18px 0;
+}
+.quiz-box p{font-weight:bold;margin-bottom:12px}
+.quiz-box label{
+    display:block;
+    font-weight:normal;
+    margin:10px 0;
+}
+.quiz-box input{
+    width:auto;
+    margin:0 8px 0 0;
+}
+.result{
+    background:#e9e4ff;
+    border:2px solid #6338df;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+}
+footer{
+    background:#101b4b;
+    color:white;
+    padding:30px;
+    text-align:center;
+}
+@media(max-width:750px){
+    header{flex-direction:column;gap:15px}
+    nav a{margin:5px;font-size:13px}
+    .hero{flex-direction:column;text-align:center}
+    .hero h1{font-size:38px}
+    .hero img{width:100%}
+    section{padding:45px 5%}
+}
+@media print{
+    header,footer,.no-print{display:none}
+    body{background:white}
+    section{padding:10px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🎓 Learn<span>Hub</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#login">Login</a>
+        <a href="#interests">Courses</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<!-- HOME PAGE -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Welcome To <span>LearnHub</span></h1>
+        <h2>Learn Today. Build Tomorrow.</h2>
+        <p>
+            Your one-stop destination for learning new technology skills.
+            Explore Generative AI, Data Analytics, Programming,
+            Cyber Security and much more.
+        </p>
+        <a href="#login" class="btn">GET STARTED →</a>
+    </div>
+
+    <img
+    src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900"
+    alt="Students learning together">
+</section>
+
+<!-- LOGIN PAGE -->
+
+<section id="login">
+    <div class="heading">
+        <h2>Login / Sign Up</h2>
+        <p>Start your learning journey with LearnHub.</p>
+    </div>
+
+    <div class="login-box">
+        <h2>Welcome Back!</h2>
+
+        <form action="#interests">
+            <label>Enter Your Name</label>
+            <input type="text" placeholder="Your full name" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="10 digit mobile number"
+            pattern="[0-9]{10}" required>
+
+            <label>Enter OTP</label>
+            <input type="text" placeholder="Enter demo OTP" required>
+
+            <div class="notice">
+                Demo login only. Real OTP delivery requires JavaScript,
+                a backend and an SMS verification service.
+            </div>
+
+            <button class="btn" type="submit">
+                LOGIN / SIGN UP
+            </button>
+        </form>
+    </div>
+</section>
+
+<!-- INTEREST PAGE -->
+
+<section id="interests">
+    <div class="heading">
+        <h2>What Are Your Interests?</h2>
+        <p>Choose your favourite field and start learning.</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="icon">🤖</div>
+            <h3>Generative AI</h3>
+            <p>Learn about artificial intelligence and AI tools.</p>
+            <a href="#genai" class="btn">Explore Course</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">📊</div>
+            <h3>Data Analytics</h3>
+            <p>Understand data and discover meaningful insights.</p>
+            <a href="#data" class="btn">Explore Course</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌐</div>
+            <h3>Web Designing</h3>
+            <p>Create attractive websites using HTML and CSS.</p>
+            <a href="#web" class="btn">Explore Course</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🔐</div>
+            <h3>Cyber Security</h3>
+            <p>Learn about digital security and online safety.</p>
+            <a href="#cyber" class="btn">Explore Course</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🐍</div>
+            <h3>Python Programming</h3>
+            <p>Learn Python from basic to advanced concepts.</p>
+            <a href="#python" class="btn">Explore Course</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>C++ Programming</h3>
+            <p>Learn programming and problem-solving skills.</p>
+            <a href="#cpp" class="btn">Explore Course</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">⌨️</div>
+            <h3>C Language</h3>
+            <p>Understand the fundamentals of programming.</p>
+            <a href="#c" class="btn">Explore Course</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🗄️</div>
+            <h3>SQL Basics</h3>
+            <p>Learn databases and SQL queries.</p>
+            <a href="#sql" class="btn">Explore Course</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- GENERATIVE AI -->
+
+<section id="genai">
+<div class="course">
+    <h2>🤖 Generative Artificial Intelligence</h2>
+
+    <p>
+        Generative AI is a branch of Artificial Intelligence that
+        creates new content such as text, images, audio, videos
+        and computer code.
+    </p>
+
+    <h3>What You Will Learn</h3>
+    <ul>
+        <li>Introduction to Artificial Intelligence</li>
+        <li>Machine Learning Basics</li>
+        <li>Generative AI Concepts</li>
+        <li>Large Language Models</li>
+        <li>Prompt Engineering</li>
+        <li>AI Tools and Applications</li>
+        <li>Future of Artificial Intelligence</li>
+    </ul>
+
+    <a href="#video-genai" class="btn">TAP TO LEARN GEN AI →</a>
+
+    <div id="video-genai">
+        <h3>Generative AI Video Lesson</h3>
+        <iframe class="video"
+        src="https://www.youtube.com/embed/DN6pcIoW1qA"
+        allowfullscreen></iframe>
+        <a href="#quiz" class="btn">Course Completed → Take Test</a>
+    </div>
+</div>
+</section>
+
+<!-- DATA ANALYTICS -->
+
+<section id="data">
+<div class="course">
+    <h2>📊 Data Analytics</h2>
+
+    <p>
+        Data Analytics is the process of collecting, cleaning,
+        analysing and interpreting data to make better decisions.
+        It is widely used in business, healthcare, research and technology.
+    </p>
+
+    <h3>What You Will Learn</h3>
+    <ul>
+        <li>Introduction to Data Analytics</li>
+        <li>Data Collection and Cleaning</li>
+        <li>Data Visualisation</li>
+        <li>Statistics and Analysis</li>
+        <li>Excel and Power BI Concepts</li>
+        <li>Python for Data Analytics</li>
+        <li>Real World Applications</li>
+    </ul>
+
+    <a href="#video-data" class="btn">START LEARNING →</a>
+
+    <div id="video-data">
+        <h3>Data Analytics Video Lesson</h3>
+        <iframe class="video"
+        src="https://www.youtube.com/embed/eGJ0SpAfi3g"
+        allowfullscreen></iframe>
+        <a href="#quiz" class="btn">Course Completed → Take Test</a>
+    </div>
+</div>
+</section>
+
+<!-- WEB DESIGNING -->
+
+<section id="web">
+<div class="course">
+    <h2>🌐 Web Designing</h2>
+
+    <p>
+        Web Designing is the process of creating attractive,
+        user-friendly and responsive websites.
+        It includes website structure, colours, layouts and typography.
+    </p>
+
+    <h3>What You Will Learn</h3>
+    <ul>
+        <li>Introduction to Web Development</li>
+        <li>HTML Basics</li>
+        <li>CSS Basics</li>
+        <li>HTML Forms and Tables</li>
+        <li>Flexbox and CSS Grid</li>
+        <li>Responsive Website Design</li>
+        <li>Website Projects</li>
+    </ul>
+
+    <a href="#video-web" class="btn">TAP TO LEARN WEB DESIGNING →</a>
+
+    <div id="video-web">
+        <h3>Web Designing Video Lesson</h3>
+        <iframe class="video"
+        src="https://www.youtube.com/embed/KLVKS5-G-K4"
+        allowfullscreen></iframe>
+        <a href="#quiz" class="btn">Course Completed → Take Test</a>
+    </div>
+</div>
+</section>
+
+<!-- CYBER SECURITY -->
+
+<section id="cyber">
+<div class="course">
+    <h2>🔐 Cyber Security</h2>
+
+    <p>
+        Cyber Security protects computers, networks and data
+        from digital threats and unauthorised access.
+    </p>
+
+    <h3>What You Will Learn</h3>
+    <ul>
+        <li>Introduction to Cyber Security</li>
+        <li>Computer Networks</li>
+        <li>Malware and Phishing Awareness</li>
+        <li>Password Security</li>
+        <li>Data Protection</li>
+        <li>Network Security Basics</li>
+        <li>Ethical Cyber Practices</li>
+    </ul>
+
+    <a href="#video-cyber" class="btn">TAP TO LEARN CYBER SECURITY →</a>
+
+    <div id="video-cyber">
+        <h3>Cyber Security Video Lesson</h3>
+        <iframe class="video"
+        src="https://www.youtube.com/embed/v3iUx2SNspY"
+        allowfullscreen></iframe>
+        <a href="#quiz" class="btn">Course Completed → Take Test</a>
+    </div>
+</div>
+</section>
+
+<!-- PYTHON -->
+
+<section id="python">
+<div class="course">
+    <h2>🐍 Python Programming</h2>
+
+    <p>
+        Python is a simple, powerful programming language
+        used in Artificial Intelligence, automation,
+        web development and data science.
+    </p>
+
+    <h3>What You Will Learn</h3>
+    <ul>
+        <li>Python Introduction</li>
+        <li>Variables and Data Types</li>
+        <li>Operators</li>
+        <li>Conditional Statements</li>
+        <li>Loops</li>
+        <li>Functions</li>
+        <li>Lists and Dictionaries</li>
+    </ul>
+
+    <a href="https://www.youtube.com/results?search_query=Python+programming+full+course+beginner"
+    target="_blank" class="btn">TAP TO LEARN PYTHON →</a>
+</div>
+</section>
+
+<!-- C++ -->
+
+<section id="cpp">
+<div class="course">
+    <h2>💻 C++ Programming</h2>
+
+    <p>
+        C++ is a general-purpose programming language
+        used in software development, game development
+        and competitive programming.
+    </p>
+
+    <h3>What You Will Learn</h3>
+    <ul>
+        <li>Introduction to C++</li>
+        <li>Variables and Data Types</li>
+        <li>Operators</li>
+        <li>Conditional Statements</li>
+        <li>Loops</li>
+        <li>Functions</li>
+        <li>Arrays and Strings</li>
+        <li>Object Oriented Programming</li>
+    </ul>
+
+    <a href="#video-cpp" class="btn">TAP TO LEARN C++ →</a>
+
+    <div id="video-cpp">
+        <h3>C++ Video Lesson</h3>
+        <iframe class="video"
+        src="https://www.youtube.com/embed/e7sAf4SbS_g"
+        allowfullscreen></iframe>
+        <a href="#quiz" class="btn">Course Completed → Take Test</a>
+    </div>
+</div>
+</section>
+
+<!-- C LANGUAGE -->
+
+<section id="c">
+<div class="course">
+    <h2>⌨️ C Language</h2>
+
+    <p>
+        C is a procedural programming language.
+        It helps students understand programming fundamentals
+        and computer memory concepts.
+    </p>
+
+    <h3>What You Will Learn</h3>
+    <ul>
+        <li>Introduction to C</li>
+        <li>Variables and Data Types</li>
+        <li>Input and Output</li>
+        <li>Operators</li>
+        <li>If Else Statements</li>
+        <li>Loops</li>
+        <li>Functions and Arrays</li>
+        <li>Pointers and Structures</li>
+    </ul>
+
+    <a href="#video-c" class="btn">TAP TO LEARN C →</a>
+
+    <div id="video-c">
+        <h3>C Language Video Lesson</h3>
+        <iframe class="video"
+        src="https://www.youtube.com/embed/irqbmMNs2Bo"
+        allowfullscreen></iframe>
+        <a href="#quiz" class="btn">Course Completed → Take Test</a>
+    </div>
+</div>
+</section>
+
+<!-- SQL -->
+
+<section id="sql">
+<div class="course">
+    <h2>🗄️ SQL Basics</h2>
+
+    <p>
+        SQL stands for Structured Query Language.
+        It is used to store, retrieve and manage data
+        in relational databases.
+    </p>
+
+    <h3>What You Will Learn</h3>
+    <ul>
+        <li>Introduction to Databases</li>
+        <li>Tables and Records</li>
+        <li>SELECT Statement</li>
+        <li>WHERE Clause</li>
+        <li>ORDER BY</li>
+        <li>INSERT and UPDATE</li>
+        <li>DELETE Statement</li>
+        <li>SQL Joins</li>
+    </ul>
+
+    <a href="#video-sql" class="btn">TAP TO LEARN SQL →</a>
+
+    <div id="video-sql">
+        <h3>SQL Video Lesson</h3>
+        <iframe class="video"
+        src="https://www.youtube.com/embed/hlGoQC332VM"
+        allowfullscreen></iframe>
+        <a href="#quiz" class="btn">Course Completed → Take Test</a>
+    </div>
+</div>
+</section>
+
+<!-- QUIZ PAGE -->
+
+<section id="quiz">
+<div class="heading">
+    <h2>🏆 LEARNHUB FINAL TEST</h2>
+    <p>15 Multiple Choice Questions</p>
+</div>
+
+<form action="#result">
+
+<div class="quiz-box">
+<p>1. What does HTML stand for?</p>
+<label><input type="radio" name="q1" required> Hyper Text Markup Language</label>
+<label><input type="radio" name="q1"> High Text Machine Language</label>
+<label><input type="radio" name="q1"> Hyper Tool Language</label>
+</div>
+
+<div class="quiz-box">
+<p>2. Which language is used for styling websites?</p>
+<label><input type="radio" name="q2" required> Python</label>
+<label><input type="radio" name="q2"> CSS</label>
+<label><input type="radio" name="q2"> SQL</label>
+</div>
+
+<div class="quiz-box">
+<p>3. What is the full form of AI?</p>
+<label><input type="radio" name="q3" required> Artificial Intelligence</label>
+<label><input type="radio" name="q3"> Automatic Internet</label>
+<label><input type="radio" name="q3"> Advanced Information</label>
+</div>
+
+<div class="quiz-box">
+<p>4. Which language is commonly used in Data Analytics?</p>
+<label><input type="radio" name="q4" required> Python</label>
+<label><input type="radio" name="q4"> HTML</label>
+<label><input type="radio" name="q4"> CSS</label>
+</div>
+
+<div class="quiz-box">
+<p>5. What does SQL stand for?</p>
+<label><input type="radio" name="q5" required> Structured Query Language</label>
+<label><input type="radio" name="q5"> Simple Question Language</label>
+<label><input type="radio" name="q5"> System Query Link</label>
+</div>
+
+<div class="quiz-box">
+<p>6. Which language is used for Cyber Security scripting?</p>
+<label><input type="radio" name="q6" required> Python</label>
+<label><input type="radio" name="q6"> HTML</label>
+<label><input type="radio" name="q6"> CSS</label>
+</div>
+
+<div class="quiz-box">
+<p>7. What is Generative AI used for?</p>
+<label><input type="radio" name="q7" required> Creating new content</label>
+<label><input type="radio" name="q7"> Only storing files</label>
+<label><input type="radio" name="q7"> Only browsing websites</label>
+</div>
+
+<div class="quiz-box">
+<p>8. Which symbol ends most C statements?</p>
+<label><input type="radio" name="q8" required> ;</label>
+<label><input type="radio" name="q8"> ?</label>
+<label><input type="radio" name="q8"> :</label>
+</div>
+
+<div class="quiz-box">
+<p>9. Which company developed Python originally?</p>
+<label><input type="radio" name="q9" required> Python Software Foundation community maintains it</label>
+<label><input type="radio" name="q9"> Microsoft</label>
+<label><input type="radio" name="q9"> Apple</label>
+</div>
+
+<div class="quiz-box">
+<p>10. Which HTML tag creates a hyperlink?</p>
+<label><input type="radio" name="q10" required> &lt;a&gt;</label>
+<label><input type="radio" name="q10"> &lt;p&gt;</label>
+<label><input type="radio" name="q10"> &lt;h1&gt;</label>
+</div>
+
+<div class="quiz-box">
+<p>11. What is a database?</p>
+<label><input type="radio" name="q11" required> An organised collection of data</label>
+<label><input type="radio" name="q11"> A programming language</label>
+<label><input type="radio" name="q11"> A computer monitor</label>
+</div>
+
+<div class="quiz-box">
+<p>12. Which language is used in this website?</p>
+<label><input type="radio" name="q12" required> HTML and CSS</label>
+<label><input type="radio" name="q12"> Java only</label>
+<label><input type="radio" name="q12"> C only</label>
+</div>
+
+<div class="quiz-box">
+<p>13. What is the purpose of Cyber Security?</p>
+<label><input type="radio" name="q13" required> Protecting digital systems</label>
+<label><input type="radio" name="q13"> Making presentations</label>
+<label><input type="radio" name="q13"> Editing photos</label>
+</div>
+
+<div class="quiz-box">
+<p>14. What is a function in programming?</p>
+<label><input type="radio" name="q14" required> A reusable block of code</label>
+<label><input type="radio" name="q14"> A computer screen</label>
+<label><input type="radio" name="q14"> A file format</label>
+</div>
+
+<div class="quiz-box">
+<p>15. Which technology is used to make websites responsive?</p>
+<label><input type="radio" name="q15" required> CSS Media Queries</label>
+<label><input type="radio" name="q15"> SQL Queries</label>
+<label><input type="radio" name="q15"> C Loops</label>
+</div>
+
+<button class="btn no-print" type="submit">
+SUBMIT TEST
+</button>
+</form>
+</section>
+
+<!-- RESULT PAGE -->
+
+<section id="result">
+<div class="result">
+    <h1>🎉 QUIZ COMPLETED!</h1>
+    <h2>Congratulations!</h2>
+    <p>You have completed your LearnHub assessment.</p>
+    <br>
+    <h2>LEARNHUB RESULT SHEET</h2>
+
+    <label>Student Name:</label>
+    <input type="text" placeholder="Enter your name">
+
+    <label>Course Name:</label>
+    <input type="text" placeholder="Enter course name">
+
+    <label>Score out of 15:</label>
+    <input type="number" min="0" max="15" placeholder="Enter your score">
+
+    <p><b>Learn Today. Build Tomorrow.</b></p>
+
+    <button class="btn no-print" onclick="window.print()">
+        DOWNLOAD / SAVE AS PDF
+    </button>
+
+    <p style="font-size:13px;margin-top:15px">
+        Note: Enter your score manually in this HTML/CSS-only demo.
+    </p>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="heading">
+    <h2>About LearnHub</h2>
+    <p>
+        LearnHub is an online learning platform designed to help
+        students explore technology, develop programming skills
+        and prepare for their future careers.
+    </p>
+    <br>
+    <h3>Our Mission</h3>
+    <p>Learn Today. Practice Every Day. Build Your Future.</p>
+</div>
+</section>
+
+<footer>
+    <h2>🎓 LearnHub</h2>
+    <p>Learn Today. Build Tomorrow.</p>
+    <p>© 2027 LearnHub. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
